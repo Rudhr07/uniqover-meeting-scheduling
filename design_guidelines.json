@@ -1,0 +1,156 @@
+{
+  "project_name": "UniQover – Meeting Scheduling Platform",
+  "design_philosophy": {
+    "archetype": "The Performance Pro (Enterprise Edition)",
+    "core_values": ["Trust", "Efficiency", "Clarity", "Professionalism"],
+    "visual_style": "Swiss High-Contrast meets Modern Fintech. Dense data, clear hierarchy, zero clutter.",
+    "theme_strategy": "Light Mode First (Crisp, Day-time business). Dark Mode supported but secondary."
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "scale": {
+      "h1": "text-4xl font-bold tracking-tight text-slate-900",
+      "h2": "text-3xl font-semibold tracking-tight text-slate-900",
+      "h3": "text-2xl font-semibold tracking-tight text-slate-900",
+      "body_large": "text-lg font-normal leading-relaxed text-slate-700",
+      "body_base": "text-base font-normal leading-relaxed text-slate-600",
+      "caption": "text-sm font-medium text-slate-500 uppercase tracking-wider"
+    },
+    "rules": [
+      "Never use Inter for Headings (h1-h3).",
+      "Use 'tracking-tight' on all headings larger than 24px.",
+      "Use 'tracking-wider' on all uppercase captions/labels."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#2C4563",
+        "foreground": "#FFFFFF",
+        "hover": "#1e3a56",
+        "active": "#152a40"
+      },
+      "secondary": {
+        "DEFAULT": "#F2A900",
+        "foreground": "#1a1a1a",
+        "hover": "#d99600"
+      },
+      "background": {
+        "app": "#F8FAFC",
+        "card": "#FFFFFF",
+        "sidebar": "#1E293B"
+      },
+      "text": {
+        "primary": "#0F172A",
+        "secondary": "#475569",
+        "muted": "#94A3B8"
+      },
+      "status": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6"
+      }
+    },
+    "usage_rules": [
+      "Primary Blue (#2C4563) is for Navigation, Primary Buttons, and Active States.",
+      "Accent Gold (#F2A900) is for High-Priority CTAs (e.g., 'Book Meeting') and Highlights only. Use sparingly.",
+      "Never use pure black (#000000). Use Slate-900 (#0F172A) instead.",
+      "Backgrounds should be Slate-50 (#F8FAFC) to reduce eye strain, not pure white."
+    ]
+  },
+  "layout": {
+    "grid_system": {
+      "dashboard": "Sidebar (280px fixed) + Main Content (Fluid)",
+      "booking_page": "Centered Card (Max-w-4xl) or Split Screen (50/50)",
+      "spacing": "Comfortable. Use p-6 or p-8 for main containers."
+    },
+    "radius": {
+      "default": "rounded-md",
+      "buttons": "rounded-md",
+      "cards": "rounded-lg"
+    },
+    "shadows": {
+      "card": "shadow-sm hover:shadow-md transition-shadow duration-200",
+      "dropdown": "shadow-lg border border-slate-100",
+      "modal": "shadow-2xl"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#2C4563] text-white hover:bg-[#1e3a56] shadow-sm font-medium px-6 py-2.5",
+      "secondary": "bg-white text-[#2C4563] border border-slate-200 hover:bg-slate-50 font-medium px-6 py-2.5",
+      "accent": "bg-[#F2A900] text-slate-900 hover:bg-[#d99600] font-bold px-6 py-2.5"
+    },
+    "cards": {
+      "default": "bg-white border border-slate-200 rounded-lg p-6 shadow-sm",
+      "interactive": "bg-white border border-slate-200 rounded-lg p-6 shadow-sm hover:border-[#2C4563]/30 cursor-pointer transition-all"
+    },
+    "inputs": {
+      "default": "h-10 rounded-md border border-slate-300 bg-white px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-slate-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2C4563] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "tables": {
+      "header": "bg-slate-50 text-slate-500 text-xs uppercase font-semibold tracking-wider border-b border-slate-200",
+      "row": "border-b border-slate-100 hover:bg-slate-50/50 transition-colors"
+    }
+  },
+  "assets": {
+    "images": {
+      "login_background": {
+        "url": "https://images.unsplash.com/photo-1761489179568-1b2dcbf395d7?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Modern corporate office building",
+        "usage": "Full screen background for Login/Auth pages with overlay"
+      },
+      "landing_hero": {
+        "url": "https://images.unsplash.com/photo-1758691737158-18ffa31c0a46?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Diverse team collaborating",
+        "usage": "Hero section of internal landing page"
+      },
+      "brand_abstract": {
+        "url": "https://images.unsplash.com/photo-1695327965006-583ad08c9589?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Abstract Blue and Gold Geometry",
+        "usage": "Subtle background accents or card headers"
+      },
+      "logo": {
+        "url": "https://customer-assets.emergentagent.com/job_appointsync-4/artifacts/rnogskbt_uniqover_logo.png",
+        "alt": "UniQover Logo"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px (Thin/Elegant)",
+      "size": "w-5 h-5 for standard UI, w-4 h-4 for dense data"
+    }
+  },
+  "motion": {
+    "transitions": "transition-all duration-200 ease-in-out",
+    "hover_lift": "hover:-translate-y-0.5",
+    "page_enter": "animate-in fade-in slide-in-from-bottom-4 duration-500"
+  },
+  "accessibility": {
+    "contrast": "Ensure all text on colored backgrounds meets WCAG AA (4.5:1).",
+    "focus": "Visible focus rings on all interactive elements (Ring-2 Ring-Navy).",
+    "testing": "All interactive elements MUST have data-testid attributes."
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'lucide-react' and 'date-fns'.",
+    "2. THEME: Configure tailwind.config.js to use the specific Navy (#2C4563) and Gold (#F2A900) colors as 'primary' and 'accent'.",
+    "3. FONTS: Add 'Manrope' (headings) and 'Inter' (body) via Google Fonts in index.html or CSS.",
+    "4. LAYOUT: Build a 'DashboardLayout' component with a fixed sidebar and top header.",
+    "5. AUTH: The Login page should use the 'login_background' image with a dark navy overlay (opacity 80%) to ensure text readability.",
+    "6. BOOKING: The Customer Booking page must be ultra-simple. No sidebar. Just a centered card flow.",
+    "7. TABLES: Use Shadcn Table component but style it with the 'tables' rules defined above (dense, uppercase headers).",
+    "8. CALENDAR: Use 'react-day-picker' (Shadcn Calendar) but style selected dates with the Gold accent color.",
+    "9. DATA-TESTID: Add data-testid to every button, input, and link."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for main backgrounds. Keep it clean and flat.",
+    "Use 'sonner' for toast notifications.",
+    "Avoid 'Inter' for headings. Use 'Manrope'.",
+    "Ensure the 'Book Meeting' button is always the most prominent element on the screen (Gold or Navy)."
+  ]
+}
